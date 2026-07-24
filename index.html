@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff4f87" />
+  <meta name="description" content="Rameon by Slurrp — a playful DIY ramen experience in Vesu, Surat." />
+  <title>Rameon by Slurrp | DIY Ramen, Vesu</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <div class="loader-bowl">
+      <span></span><span></span><span></span>
+      <div>🍜</div>
+    </div>
+    <p>Heating things up…</p>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a href="#top" class="brand" aria-label="Rameon home">
+      <img class="brand-logo" src="assets/rameon-logo.svg" alt="Rameon by Slurrp" />
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#experience">Experience</a>
+      <a href="#build">Build a bowl</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+    </nav>
+
+    <a class="header-cta magnetic" href="https://www.instagram.com/rameon_by_slurrp/" target="_blank" rel="noreferrer">Instagram <span>↗</span></a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <aside class="mobile-menu" aria-hidden="true">
+    <a href="#experience">Experience</a>
+    <a href="#build">Build a bowl</a>
+    <a href="#menu">Menu</a>
+    <a href="#visit">Visit</a>
+    <a href="https://www.instagram.com/rameon_by_slurrp/" target="_blank" rel="noreferrer">Instagram ↗</a>
+  </aside>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-orb orb-one" data-speed="0.08"></div>
+      <div class="hero-orb orb-two" data-speed="-0.05"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><i></i> Vesu’s DIY ramen playground</div>
+        <h1>
+          Pick it.<br />
+          Cook it.<br />
+          <span class="scribble">Slurrrp it.</span>
+        </h1>
+        <p>Choose your noodles, turn up the spice, stack your toppings and make a bowl that is unmistakably yours.</p>
+        <div class="hero-actions">
+          <a href="#build" class="btn btn-dark magnetic">Build your bowl <span>↓</span></a>
+          <a href="#visit" class="text-link">Find us in Vesu <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><b>01</b> Pick</span>
+          <span><b>02</b> Cook</span>
+          <span><b>03</b> Top</span>
+          <span><b>04</b> Slurp</span>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" data-delay="150">
+        <div class="sticker sticker-one" data-speed="0.14">DIY<br />YOUR<br />WAY!</div>
+        <div class="sticker sticker-two" data-speed="-0.12">HOT<br />STUFF</div>
+        <div class="sticker sticker-three" data-speed="0.09">✦</div>
+
+        <div class="ramen-stage" id="heroBowl">
+          <div class="steam steam-a"></div>
+          <div class="steam steam-b"></div>
+          <div class="steam steam-c"></div>
+          <div class="chopsticks"><i></i><i></i></div>
+          <div class="noodle-lift">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="hero-bowl">
+            <div class="broth">
+              <i class="egg"></i>
+              <i class="leaf leaf-1"></i>
+              <i class="leaf leaf-2"></i>
+              <i class="naruto">✿</i>
+              <i class="mushroom"></i>
+              <i class="noodles n-1"></i>
+              <i class="noodles n-2"></i>
+              <i class="noodles n-3"></i>
+            </div>
+            <div class="bowl-face"><span>˘</span><b>ᴗ</b><span>˘</span></div>
+          </div>
+          <div class="bowl-shadow"></div>
+        </div>
+
+        <div class="hero-note">Made by you.<br /><strong>Loved by your camera roll.</strong></div>
+      </div>
+
+      <div class="scroll-cue"><span></span> SCROLL TO SLURP</div>
+    </section>
+
+    <section class="ticker" aria-label="Rameon highlights">
+      <div class="ticker-track">
+        <span>DIY RAMEN</span><i>✦</i><span>KOREAN-INSPIRED</span><i>✦</i><span>PHOTOBOOTH</span><i>✦</i><span>VESU, SURAT</span><i>✦</i>
+        <span>DIY RAMEN</span><i>✦</i><span>KOREAN-INSPIRED</span><i>✦</i><span>PHOTOBOOTH</span><i>✦</i><span>VESU, SURAT</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="experience section-pad" id="experience">
+      <div class="section-heading reveal">
+        <div>
+          <span class="kicker">About Rameon</span>
+          <h2>A DIY ramen stop in Vesu.</h2>
+        </div>
+        <p>Choose your ramen, cook it at the station, add the toppings you like and make the bowl completely your own.</p>
+      </div>
+
+      <div class="experience-grid">
+        <article class="feature-card feature-large about-rameon-card reveal" id="aboutRameon">
+          <div class="card-number">01</div>
+
+          <div class="about-rameon-visual" aria-hidden="true">
+            <span class="about-location">VESU · SURAT</span>
+            <img class="about-wordmark" src="assets/rameon-logo.svg" alt="" />
+
+            <div class="about-bowl-sketch">
+              <i class="about-steam steam-a"></i>
+              <i class="about-steam steam-b"></i>
+              <i class="about-steam steam-c"></i>
+              <div class="about-bowl-face"><span>•</span><b>ᴗ</b><span>•</span></div>
+            </div>
+
+            <p class="about-hand-note">pick · cook · top · slurp</p>
+          </div>
+
+          <div class="about-rameon-copy">
+            <span class="about-eyebrow">The idea is simple</span>
+            <h3>Ramen, made your way.</h3>
+            <p>Rameon by Slurrp is a DIY ramen café in Vesu. You choose the noodles, cook them at the station and finish the bowl with the toppings and spice level you actually want. It is relaxed, colourful and easy to enjoy with friends.</p>
+
+            <div class="about-steps" aria-label="How Rameon works">
+              <div><b>01</b><span>Pick your ramen</span></div>
+              <div><b>02</b><span>Cook at the station</span></div>
+              <div><b>03</b><span>Add your favourites</span></div>
+            </div>
+
+            <a class="about-link" href="#builder">Build your bowl <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="feature-card feature-tall reveal tilt-card" data-delay="100">
+          <div class="card-number">02</div>
+          <div class="illustration cook-station" aria-hidden="true">
+            <div class="station-screen"><span>02:30</span><i></i></div>
+            <div class="station-pot"><div></div></div>
+            <div class="station-steam s1"></div><div class="station-steam s2"></div>
+            <div class="station-btns"><i></i><i></i><i></i></div>
+          </div>
+          <div class="feature-content">
+            <span>Be your own chef</span>
+            <h3>Cook. Click. Repeat.</h3>
+            <p>Use the DIY station, follow the timer and finish your bowl exactly the way you like it.</p>
+          </div>
+        </article>
+
+        <article class="feature-card feature-small coral reveal tilt-card" data-delay="180">
+          <div class="card-number">03</div>
+          <div class="photo-strip" aria-hidden="true">
+            <div>✌</div><div>🍜</div><div>♥</div>
+          </div>
+          <div class="feature-content">
+            <span>Say kimchiii</span>
+            <h3>Hit the photobooth.</h3>
+            <p>One bowl, three poses, unlimited evidence.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="builder-section section-pad" id="build">
+      <div class="builder-backdrop" data-speed="0.04">RAMEON</div>
+      <div class="section-heading light reveal">
+        <div>
+          <span class="kicker">Try it here first</span>
+          <h2>Build your dream bowl.</h2>
+        </div>
+        <p>Tap your picks and watch the bowl change. Your actual masterpiece happens at the café.</p>
+      </div>
+
+      <div class="builder-wrap reveal">
+        <div class="builder-marquee" aria-hidden="true"><div><span>RAMEON LAB</span><i>✦</i><span>LIVE BOWL CAM</span><i>✦</i><span>MIX YOUR MOOD</span><i>✦</i><span>RAMEON LAB</span><i>✦</i><span>LIVE BOWL CAM</span><i>✦</i></div></div>
+
+        <div class="builder-controls">
+          <div class="builder-intro">
+            <div><span class="live-dot"></span> Interactive flavour lab</div>
+            <p>Three quick choices. One bowl with your exact energy.</p>
+          </div>
+
+          <div class="builder-step" data-step="noodle">
+            <div class="step-title"><span>1</span><div><small>Choose your universe</small><h3>Noodle base</h3></div></div>
+            <div class="option-row noodle-deck">
+              <button class="option active" data-value="Classic" data-color="#f4c35b"><b>01</b><span>☀</span><strong>Classic</strong><small>savory glow</small></button>
+              <button class="option" data-value="Fire" data-color="#ff5c55"><b>02</b><span>♨</span><strong>Fire</strong><small>chaos mode</small></button>
+              <button class="option" data-value="Creamy" data-color="#f6dfb7"><b>03</b><span>☁</span><strong>Creamy</strong><small>soft landing</small></button>
+              <button class="option" data-value="Kimchi" data-color="#ff8f6b"><b>04</b><span>✦</span><strong>Kimchi</strong><small>tangy pop</small></button>
+            </div>
+          </div>
+
+          <div class="builder-step" data-step="spice">
+            <div class="step-title"><span>2</span><div><small>Turn the heat dial</small><h3>Spice level</h3></div></div>
+            <div class="spice-console">
+              <div class="spice-readout"><span>HEAT SIGNAL</span><strong id="spiceReadout">02</strong><small id="spiceWord">CHILL</small></div>
+              <div class="range-wrap">
+                <input id="spiceRange" type="range" min="1" max="5" value="2" aria-label="Spice level" />
+                <div class="range-pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="spice-labels"><span>Chill</span><span>Brave</span><span>Unhinged</span></div>
+            </div>
+          </div>
+
+          <div class="builder-step" data-step="toppings">
+            <div class="step-title"><span>3</span><div><small>Stack the good stuff</small><h3>Toppings</h3></div></div>
+            <div class="topping-grid">
+              <button class="topping active" data-value="Corn"><span>🌽</span><strong>Corn</strong><small>sweet pop</small></button>
+              <button class="topping active" data-value="Cheese"><span>🧀</span><strong>Cheese</strong><small>melty pull</small></button>
+              <button class="topping" data-value="Mushroom"><span>🍄</span><strong>Mushroom</strong><small>umami bite</small></button>
+              <button class="topping" data-value="Greens"><span>🥬</span><strong>Greens</strong><small>fresh crunch</small></button>
+              <button class="topping" data-value="Tofu"><span>◻</span><strong>Tofu</strong><small>soft cube</small></button>
+              <button class="topping" data-value="Nori"><span>▰</span><strong>Nori</strong><small>ocean hit</small></button>
+            </div>
+          </div>
+
+          <button class="surprise-btn" id="surpriseMe" type="button"><span>✦</span> Surprise me <small>randomise the whole bowl</small></button>
+        </div>
+
+        <div class="builder-preview">
+          <div class="preview-grid" aria-hidden="true"></div>
+          <div class="preview-header"><span><i></i> LIVE BOWL CAM</span><b>REC 00:<em id="recSeconds">12</em></b></div>
+          <div class="preview-sticker">YOUR<br />BOWL</div>
+          <div class="preview-stage">
+            <span class="preview-ring pr-one"></span><span class="preview-ring pr-two"></span>
+            <div class="ingredient-float float-corn">●</div><div class="ingredient-float float-leaf">❧</div><div class="ingredient-float float-star">✦</div>
+            <div class="mini-steam ms1"></div><div class="mini-steam ms2"></div>
+            <div class="preview-bowl" id="previewBowl">
+              <div class="preview-broth">
+                <span class="top corn">● ● ●</span>
+                <span class="top cheese">▱</span>
+                <span class="top mushroom">♠</span>
+                <span class="top greens">❧</span>
+                <span class="top tofu">□ □</span>
+                <span class="top nori">▰</span>
+                <i class="swirl sw1"></i><i class="swirl sw2"></i><i class="swirl sw3"></i>
+              </div>
+              <div class="preview-face">• ᴗ •</div>
+            </div>
+          </div>
+          <div class="recipe-ticket">
+            <div class="ticket-top"><span>RAMEON RECIPE #<b id="recipeNumber">0412</b></span><i>DIY / VESU</i></div>
+            <div class="bowl-summary">
+              <small>Your current creation</small>
+              <h3 id="bowlName">Classic glow bowl</h3>
+              <p id="bowlSummary">Classic noodles · Spice 2/5 · Corn + Cheese</p>
+            </div>
+            <div class="ticket-code" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <a href="#visit" class="btn btn-light magnetic">Make it for real <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading reveal">
+        <div>
+          <span class="kicker">Craving forecast</span>
+          <h2>Choose your kind of comfort.</h2>
+        </div>
+        <div class="menu-filters" role="group" aria-label="Menu filters">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="mellow">Mellow</button>
+          <button data-filter="spicy">Spicy</button>
+          <button data-filter="snack">Sides</button>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card reveal" data-category="mellow">
+          <div class="menu-art art-cream">
+            <div class="mini-food-bowl"><i></i><span>◒</span><b>❧</b></div>
+            <em>SOFT & COSY</em>
+          </div>
+          <div class="menu-copy"><div><span>01</span><h3>Seoul Cream</h3></div><p>Silky, mellow and made for cheese pulls.</p><small>CREAMY · COMFORTING</small></div>
+        </article>
+
+        <article class="menu-card reveal" data-category="spicy" data-delay="70">
+          <div class="menu-art art-fire">
+            <div class="mini-food-bowl"><i></i><span>◒</span><b>♨</b></div>
+            <em>TURN IT UP</em>
+          </div>
+          <div class="menu-copy"><div><span>02</span><h3>Firecracker</h3></div><p>A bold bowl for people who never order mild.</p><small>SPICY · PUNCHY</small></div>
+        </article>
+
+        <article class="menu-card reveal" data-category="mellow" data-delay="140">
+          <div class="menu-art art-kimchi">
+            <div class="mini-food-bowl"><i></i><span>◒</span><b>✿</b></div>
+            <em>TANGY ENERGY</em>
+          </div>
+          <div class="menu-copy"><div><span>03</span><h3>Kimchi Pop</h3></div><p>Bright, tangy and full of fermented flavour.</p><small>TANGY · UMAMI</small></div>
+        </article>
+
+        <article class="menu-card reveal" data-category="spicy" data-delay="210">
+          <div class="menu-art art-garlic">
+            <div class="mini-food-bowl"><i></i><span>◒</span><b>✦</b></div>
+            <em>DARK & BOLD</em>
+          </div>
+          <div class="menu-copy"><div><span>04</span><h3>Midnight Garlic</h3></div><p>Roasty garlic notes with a deep savoury kick.</p><small>GARLICKY · RICH</small></div>
+        </article>
+
+        <article class="menu-card reveal" data-category="snack" data-delay="280">
+          <div class="menu-art art-snack">
+            <div class="snack-box"><span>◖</span><span>◗</span><span>●</span></div>
+            <em>SIDE QUEST</em>
+          </div>
+          <div class="menu-copy"><div><span>05</span><h3>Korean Bites</h3></div><p>Crispy little extras for the table.</p><small>CRUNCHY · SHAREABLE</small></div>
+        </article>
+
+        <article class="menu-card reveal" data-category="snack" data-delay="350">
+          <div class="menu-art art-drink">
+            <div class="drink-cup"><i></i><span>●</span></div>
+            <em>SIP BREAK</em>
+          </div>
+          <div class="menu-copy"><div><span>06</span><h3>Fizz & Chill</h3></div><p>Cold, colourful and ready to calm the spice.</p><small>FIZZY · REFRESHING</small></div>
+        </article>
+      </div>
+      <p class="menu-note">Concept menu shown for the website preview. Replace names and details with the café’s current official menu.</p>
+    </section>
+
+    <section class="vibe-section">
+      <div class="vibe-copy section-pad reveal">
+        <span class="kicker">The Rameon mood</span>
+        <h2>Come hungry.<br />Leave with <i>content.</i></h2>
+        <p>Soft neon, instant noodle nostalgia, a photobooth and the unmistakable sound of a room full of happy slurping.</p>
+        <a href="https://www.instagram.com/rameon_by_slurrp/" target="_blank" rel="noreferrer" class="btn btn-dark magnetic">See the latest reels <span>↗</span></a>
+      </div>
+      <div class="vibe-collage" aria-hidden="true">
+        <div class="polaroid polaroid-a" data-speed="0.08"><div class="polaroid-art pa-one">✌<span>RAMEON</span></div><p>ramen date!</p></div>
+        <div class="polaroid polaroid-b" data-speed="-0.06"><div class="polaroid-art pa-two">🍜</div><p>made this myself</p></div>
+        <div class="polaroid polaroid-c" data-speed="0.1"><div class="polaroid-art pa-three">♥</div><p>Vesu nights</p></div>
+        <div class="neon-sign">SLURP<br />LOUDER</div>
+      </div>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <div class="visit-card reveal">
+        <div class="visit-copy">
+          <span class="kicker">Your table is waiting</span>
+          <h2>Meet us in Vesu.</h2>
+          <p>Rameon by Slurrp<br />Rebounce Compound Corner<br />Vesu, Surat, Gujarat</p>
+          <div class="visit-actions">
+            <a class="btn btn-dark magnetic" href="https://www.google.com/maps/search/?api=1&query=Rameon+by+Slurrp+Rebounce+Compound+Corner+Vesu+Surat" target="_blank" rel="noreferrer">Get directions <span>↗</span></a>
+            <a class="text-link" href="https://www.instagram.com/rameon_by_slurrp/" target="_blank" rel="noreferrer">Check current hours on Instagram <span>↗</span></a>
+          </div>
+        </div>
+        <div class="map-art" aria-label="Illustrated map of Vesu">
+          <div class="road road-a"></div><div class="road road-b"></div><div class="road road-c"></div>
+          <div class="map-label ml-one">VESU</div><div class="map-label ml-two">REBounce</div><div class="map-label ml-three">SURAT</div>
+          <div class="map-pin"><span>🍜</span></div>
+          <div class="map-sticker">YOU<br />ARE<br />HUNGRY</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <a href="#top" class="footer-brand footer-brand-image"><img src="assets/rameon-logo.svg" alt="Rameon by Slurrp" /></a>
+      <p>DIY ramen. Big mood.<br />Vesu, Surat.</p>
+      <div class="footer-links">
+        <a href="#experience">Experience</a>
+        <a href="#build">Build a bowl</a>
+        <a href="#menu">Menu preview</a>
+        <a href="#visit">Location</a>
+        <a href="https://www.instagram.com/rameon_by_slurrp/" target="_blank" rel="noreferrer">Instagram ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <b id="year"></b> Rameon by Slurrp</span><span>Made with noodles & good decisions.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
